@@ -1,5 +1,5 @@
 # Intro
-The Carapace Proxy can be performed in actually two ways:
+The Carapace Proxy configuration can be performed in actually two ways:
 * Before starting, by a _static configuration file_.
 * Bith server up, by a _dynamic configuration file_ or by the _Admin UI > Configuration_.
 
