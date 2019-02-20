@@ -4,5 +4,5 @@ The Carapace Proxy can be performed in actually two ways:
 * with server up, by a _dynamic configuration file_ or by the _Admin UI > Configuration_.
 
 ## Static configuration
-
+The static configuration is applied only once, when the server starts. The configuration file has to be located in the _configuration folder_ of the server (_carapace-server/conf_)
 ## Dynamic configuration
