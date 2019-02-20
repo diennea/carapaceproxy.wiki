@@ -3,7 +3,7 @@ This is a simple draft about main concepts and contents of Carapace proxy, what 
 
 ## Components
 ### 1. Listeners
-Listeners are the _entrypoints_ of the reverse proxy for internet connections.
+Listeners are the _entrypoints_ of the reverse proxy for incoming connections.
 You need to configure them by specifying the url and port where to listen for connections.
 
 ### 2. Routes
