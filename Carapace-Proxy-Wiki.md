@@ -12,10 +12,10 @@ Each route defines an _url-pattern_ used to match the incoming http request and 
 
 ### 3. Actions
 Up to now 4 different types of Actions may be specified:
-* "proxy"
-* "cache"
-* "static" -> used to serve a static resource (file)
-* "acme-challenge" -> a "kind of" static action but used to serve the _acme challenge token_ used by _Let's Encrypt_ in _HTTP Challenge_ for _Dynamic Certificates issuing_.
+* **static**: used to serve a static resource (file)
+* **acme-challenge**: a "kind of" static action but used to serve the _acme challenge token_ used by the _Let's Encrypt_ service in order to perform required HTTP challenges in dynamic certificates issuing
+* **proxy**: used to redirect the incoming connection to one of the specified _backends_ told by the action _director_
+* **cache**:
 
 Default actions managed by de proxy:
 * "proxy-all"
