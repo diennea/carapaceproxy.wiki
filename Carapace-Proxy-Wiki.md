@@ -11,7 +11,7 @@ Are the way you tell the proxy what to do when an incoming connection (at a List
 Each route defines an _url-pattern_ used to match the incoming http request and the _action_ to perform in response to the request.
 
 ### 3. Actions
-Up to now 4 different types of Actions may be specified:
+Up to now 4 different types of Actions exists:
 * **static**: used to serve a static resource (file)
 * **acme-challenge**: a "kind of" static action but used to serve the _acme challenge token_ used by the _Let's Encrypt_ service in order to perform required HTTP challenges in dynamic certificates issuing
 * **proxy**: used to redirect the incoming connection to the first available _backend_ from those specified by the action _director_
