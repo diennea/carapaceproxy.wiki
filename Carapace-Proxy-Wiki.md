@@ -17,12 +17,12 @@ Up to now 4 different types of Actions exist:
 * **proxy**: used to redirect the incoming connection to the first available _backend_ from those specified by the action _director_;
 * **cache**: like _proxy_ action but with "cache resources" management. Up to now cached resources are images (_png, gif, jpg, jpeg_), scripts (_js_), stylesheets (_css_) and fonts (_woff2_).
 
-By default, you would't need to define _actions_, because Carapace yet provides those would be the most common used:
-* **proxy-all**
-* **cache-if-possible**
-* **not-found**
-* **internal-error**
-* **acme-challenge**
+By default, whether you do not want/need to define your own _actions_, Carapace provides a set of basic and common used actions:
+* **proxy-all**: type _proxy_ and _default director_ (*);
+* **cache-if-possible**: type _cache_ and _default director_ (*);
+* **not-found**: type _static_, and _default not-found_ page;
+* **internal-error**: type _static_, and _default internal-error_ page;
+* **acme-challenge**: type _acme-challenge_
 
 ### 4. Directors
 
