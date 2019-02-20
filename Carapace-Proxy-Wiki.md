@@ -11,7 +11,7 @@ Are the way you tell the proxy what to do when an incoming connection (at a List
 Each route defines an _url-pattern_ used to match the incoming http request and an _action_ that has to be perform in response to the request.
 
 ### 3. Actions
-Default actions:
+Default actions managed by de proxy:
 * "proxy-all"
 * "cache-if-possible"
 * "not-found"
