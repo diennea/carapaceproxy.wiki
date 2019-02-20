@@ -5,7 +5,8 @@ The Carapace Proxy can be performed in actually two ways:
 
 ## Static configuration
 The static configuration is applied only once, when the server starts. The configuration file has to be located in the _configuration folder_ of the server (_carapace-server/conf_) named _server.properties_.
-Follows an example of static-configuration file:
-
+For an example of static-configuration file see [server.properties](https://github.com/diennea/carapaceproxy/blob/master/carapace-server/src/main/resources/conf/server.properties).
 
 ## Dynamic configuration
+The dynamic configuration is applied whenever the server is running and you apply a new configuration by the REST API exposed (at path _api/config/apply_) or edit the current configuration by the _Admin UI > Configuration_.
+For an example of static-configuration file see [server.db.dynamic.properties](https://github.com/diennea/carapaceproxy/blob/master/carapace-server/src/main/resources/conf/server.db.dynamic.properties).
