@@ -1,5 +1,3 @@
-# Welcome to the carapaceproxy wiki!
-
 ## Intro
 This is a simple draft about main concepts and contents of Carapace proxy, what it does and how.
 
