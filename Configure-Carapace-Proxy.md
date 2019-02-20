@@ -1,7 +1,7 @@
 # Intro
 The Carapace Proxy configuration can be performed in actually two ways:
-* Before starting, by a _static configuration file_.
-* Bith server up, by a _dynamic configuration file_ or by the _Admin UI > Configuration_.
+* Before starting the service, by a _static configuration file_ that Carapace automatically loads.
+* With server up, applying a new configuration (named _dynamic_) with the REST API exposed or by editing the current one in the _Admin UI > Configuration_.
 
 ## Static configuration
 The static configuration is applied only once, when the server starts. The configuration file has to be located in the _configuration folder_ of the server (_carapace-server/conf_) named _server.properties_.
