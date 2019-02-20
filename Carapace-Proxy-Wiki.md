@@ -25,8 +25,7 @@ By default, whether you do not want/need to define your own _actions_, Carapace 
 * **acme-challenge**: type _acme-challenge_.
 
 ### 4. Directors
-Used in actions of type _proxy_ and _cache_, directors define which backends (by common separated _id_s) has to be proxed.
+Used in actions of type _proxy_ and _cache_, directors define to which backends (by common separated _ids_) perform connection proxing.
 
 ### 5. Backends
-
-
+Are the services that you want to expose to the internet and to hide behind the proxy. All you need to define are the _id_, _hostname_, _port_ and whether it's enable.
