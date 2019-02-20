@@ -22,9 +22,11 @@ By default, whether you do not want/need to define your own _actions_, Carapace 
 * **cache-if-possible**: type _cache_ and _default director_ (*);
 * **not-found**: type _static_, and _default not-found_ page;
 * **internal-error**: type _static_, and _default internal-error_ page;
-* **acme-challenge**: type _acme-challenge_
+* **acme-challenge**: type _acme-challenge_.
 
 ### 4. Directors
+Used in actions of type _proxy_ and _cache_, directors define which backends (by common separated _id_s) has to be proxed.
 
 ### 5. Backends
+
 
