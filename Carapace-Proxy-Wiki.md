@@ -11,6 +11,12 @@ Are the way you tell the proxy what to do when an incoming connection (at a List
 Each route defines an _url-pattern_ used to match the incoming http request and an _action_ that has to be perform in response to the request.
 
 ### 3. Actions
+Up to now 4 different types of Actions may be specified:
+* "proxy"
+* "cache"
+* "static" -> used to serve a static resource (file)
+* "acme-challenge" -> a "kind of" static action but used to serve the _acme challenge token_ used by _Let's Encrypt_ in _HTTP Challenge_ for _Dynamic Certificates issuing_.
+
 Default actions managed by de proxy:
 * "proxy-all"
 * "cache-if-possible"
