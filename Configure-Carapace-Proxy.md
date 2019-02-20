@@ -9,4 +9,4 @@ For an example of static-configuration file see [server.properties](https://gith
 
 ## Dynamic configuration
 The configuration is named _dynamic_ whenever the server is running and you submit a new configuration (by the REST API exposed, performing a POST request to _api/config/apply_ with the configuration you want to apply) or edit the current one by the _Admin UI > Configuration_.
-For an example of static-configuration file see [server.db.dynamic.properties](https://github.com/diennea/carapaceproxy/blob/master/carapace-server/src/main/resources/conf/server.db.dynamic.properties).
+For an example of dynamic-configuration file see [server.db.dynamic.properties](https://github.com/diennea/carapaceproxy/blob/master/carapace-server/src/main/resources/conf/server.db.dynamic.properties).
