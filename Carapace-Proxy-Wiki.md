@@ -8,7 +8,7 @@ You need to configure them by specifying the host and port where to listen for.
 
 ### 2. Routes
 Are the way you tell the proxy what to do when an incoming connection (at a Listener) is established.
-Each route defines an _url-pattern_ used to match the incoming http request and an _action_ that has to be perform in response to the request.
+Each route defines an _url-pattern_ used to match the incoming http request and an _action_ that is performed in response to the request.
 
 ### 3. Actions
 Up to now 4 different types of Actions may be specified:
