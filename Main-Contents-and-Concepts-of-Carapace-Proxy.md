@@ -1,7 +1,5 @@
 # Intro
-This is a simple draft about main concepts and contents of Carapace proxy, what it does and how.
-
-## 
+This is a simple draft about main contents and concepts of Carapace Proxy, what it does and how.
 
 # Components
 ## 1. Listeners
