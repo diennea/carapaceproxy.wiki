@@ -7,7 +7,7 @@ Listeners are the _entrypoints_ of the reverse proxy for incoming connections.
 You need to configure them by specifying the host and port where to listen for.
 
 ## Routes
-Are the way you tell the proxy what to do when an incoming connection (at a Listener) is established.
+Routes are the way you tell the proxy what to do when an incoming connection (at a Listener) is established.
 Each route defines an _url-pattern_ used to match the incoming http request and the _action_ to perform in response to the request.
 
 ## Actions
