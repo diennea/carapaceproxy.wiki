@@ -19,3 +19,20 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 4. Add a _Route_ that maps each request that match with a specified _regexp_ to the defined action.
 
 ### 1. Backend setup
+`backend.1.id=localhost:8086` id to use in the _Director_ definition<br>
+`backend.1.host=localhost`<br>
+`backend.1.port=8086`<br>
+`backend.1.probePath=/tomcatstatus/up` path where the proxy lookup for the backend health status<br>
+`backend.1.enabled=true`<br>
+
+### 2. Director setup
+`director.1.id=director1`id to use in the _Action_ definition<br>
+`director.1.backends=localhost:8086`set of backends ids to direct to <br>
+`director.1.enabled=true`<br>
+
+### 3. Action setup
+`action.1.id=action1` id to use in the _Route_ definition<br>
+`action.1.type=cache` type of the action for proxy with caching enabled<br>
+`action.1.director=director1` id of the director to use<br>
+`action.1.enabled=true`<br>
+
