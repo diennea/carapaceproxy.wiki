@@ -26,8 +26,8 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 `backend.1.enabled=true`<br>
 
 ### 2. Director setup
-`director.1.id=director1`id to use in the _Action_ definition<br>
-`director.1.backends=localhost:8086`set of backends ids to direct to <br>
+`director.1.id=director1` id to use in the _Action_ definition<br>
+`director.1.backends=localhost:8086` set of backends ids to direct to <br>
 `director.1.enabled=true`<br>
 
 ### 3. Action setup
@@ -36,3 +36,8 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 `action.1.director=director1` id of the director to use<br>
 `action.1.enabled=true`<br>
 
+### 4. Route setup
+`route.1.id=route1`<br>
+`route.1.action=action1` id of the _Action_ to perform<br>
+`route.1.match=regexp .*test.*` _RegEx_ used for the request mapping<br>
+`route.1.enabled=true`<br>
