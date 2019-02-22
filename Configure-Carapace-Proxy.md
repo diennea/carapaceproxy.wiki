@@ -22,7 +22,7 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 `backend.1.id=localhost:8086` id to use in the _Director_ definition<br>
 `backend.1.host=localhost`<br>
 `backend.1.port=8086`<br>
-`backend.1.probePath=/tomcatstatus/up` path where the proxy lookup for the backend health status<br>
+`backend.1.probePath=/tomcatstatus/up` path where the proxy lookups for the backend reachability<br>
 `backend.1.enabled=true`<br>
 
 ### 2. Director setup
