@@ -47,7 +47,7 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 Carapace Proxy features an [ACME](https://en.wikipedia.org/wiki/Automated_Certificate_Management_Environment) client that allows you to __automatically__ manage _dynamic certificates_ for configured backends, by a manager that takes care of performing all necessary steps needed to issue and renew all certificates from the [Let's Encrypt](https://letsencrypt.org/) CA.
 <br>
 
-__IMPORTANT:__ Before go ahead and configure Carapace to manage dynamic certificates, we suggest you to read [Let's Encrypt Rate Limits Policy](https://letsencrypt.org/docs/rate-limits/).
+__Important:__ Before go ahead and configure Carapace to manage dynamic certificates, we suggest you to read [Let's Encrypt Rate Limits Policy](https://letsencrypt.org/docs/rate-limits/).
 <br>
 
 ### Enabling Carapace to manage Dynamic Certificates
