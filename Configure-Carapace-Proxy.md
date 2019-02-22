@@ -42,4 +42,21 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 `route.1.match=regexp .*test.*` _RegEx_ used for the request mapping (whether not specified the route will be match to every request)<br>
 `route.1.enabled=true`<br>
 
-## Configure _Dynamic Certificate_
+## Configure a _Dynamic Certificate_ for a Backend
+Carapace Proxy features an [ACME](https://en.wikipedia.org/wiki/Automated_Certificate_Management_Environment) client that allows you to __automatically__ manage _dynamic certificates_ for configured backends, via In fact, all _dynamic certificates_ are automatically issued and renewed by Carapace via [Let's Encrypt](https://letsencrypt.org/) CA.
+
+
+
+Certificati dinamici con Let's Encrypt
+
+    Let's Encrypt Rate Limits Policy https://letsencrypt.org/docs/rate-limits/
+
+    Attivazione/disabilitazione DynamicCertificatesManager (da file di configurazione caricato all'avvio del servizio)
+    dynamiccertificatesmanager.period= #0 - disattivato (default);  >0 - attivato con periodo di esecuzione pari a quello specificato
+
+    Dimensione chiavi dominii (da file di configurazione caricato all'avvio del servizio)
+    dynamiccertificatesmanager.keypairssize= # dimensione in byte (default 2048)
+
+    Configurazione dominii da gestire
+    certificate.i.hostname= #dominio da registrater
+    certificate.i.isdynamic= #true | false(default)
