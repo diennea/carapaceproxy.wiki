@@ -19,27 +19,27 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 4. Add a [Route](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#routes) to map each request that matches a specified _regexp_ to the defined action.
 
 ### 1. Backend setup
-`backend.1.id=localhost:8086` id to use in the _Director_ definition<br>
+`backend.1.id=localhost:8086`    id to use in the _Director_ definition<br>
 `backend.1.host=localhost`<br>
 `backend.1.port=8086`<br>
-`backend.1.probePath=/tomcatstatus/up` path where the proxy looks up to check the backend reachability<br>
+`backend.1.probePath=/tomcatstatus/up`    path where the proxy looks up to check the backend reachability<br>
 `backend.1.enabled=true`<br>
 
 ### 2. Director setup
-`director.1.id=director1` id to use in the _Action_ definition<br>
-`director.1.backends=localhost:8086` set of __comma-separated__ backends ids to direct to <br>
+`director.1.id=director1`    id to use in the _Action_ definition<br>
+`director.1.backends=localhost:8086`    set of __comma-separated__ backends ids to direct to <br>
 `director.1.enabled=true`<br>
 
 ### 3. Action setup
-`action.1.id=action1` id to use in the _Route_ definition<br>
-`action.1.type=cache` type of the action (for all the available action types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))<br>
-`action.1.director=director1` id of the director to use<br>
+`action.1.id=action1`    id to use in the _Route_ definition<br>
+`action.1.type=cache`    type of the action (for all the available action types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))<br>
+`action.1.director=director1`    id of the director to use<br>
 `action.1.enabled=true`<br>
 
 ### 4. Route setup
 `route.1.id=route1`<br>
-`route.1.action=action1` id of the _Action_ to perform<br>
-`route.1.match=regexp .*test.*` _RegEx_ used for the request mapping (whether not specified the route will be match to every request)<br>
+`route.1.action=action1`    id of the _Action_ to perform<br>
+`route.1.match=regexp .*test.*`    _RegEx_ used for the request mapping (whether not specified the route will be match to every request)<br>
 `route.1.enabled=true`
 <br>
 
@@ -51,15 +51,18 @@ __IMPORTANT:__ Before go ahead and configure Carapace to manage dynamic certific
 <br>
 
 ### Enabling Carapace to manage Dynamic Certificates
-By default dynamic certificates management is disabled. To enable it, you need to set an execution period > 0 for the _Dynamic Certificates Manager_ as follow:<br>
-`dynamiccertificatesmanager.period=30`    # period in seconds
+By default dynamic certificates management is disabled. To enable it, you need to set an execution period > 0 for the _Dynamic Certificates Manager_ as follow:
+<br>
+`dynamiccertificatesmanager.period=30`    in seconds
 <br>
 
-Once enabled, you can specify the size (bytes) of the Key Pairs (Public + Private keys) generated to perform certificate signing for a specific domain (default value is 2048).<br>
-`dynamiccertificatesmanager.keypairssize= # dimensione in byte (default 2048)`
+Once enabled, you can specify the size (bytes) of the Key Pairs (Public + Private keys) generated to perform certificate signing for a specific domain (default value is 2048):
+<br>
+`dynamiccertificatesmanager.keypairssize=1024`    size in bytes    
 <br>
 
-Finally, all you need to do is setup the hostnames for those you want to get a dynamic certificate:
-Configurazione dominii da gestire
-    certificate.i.hostname= #dominio da registrater
-    certificate.i.isdynamic= #true | false(default)
+Finally, all you need to do is setup the hostnames for those you want manage a dynamic certificate:
+<br>
+`certificate.i.hostname=backend_domain`
+`certificate.i.dynamic=true`    default false
+<br>
