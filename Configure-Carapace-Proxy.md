@@ -41,3 +41,5 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 `route.1.action=action1` id of the _Action_ to perform<br>
 `route.1.match=regexp .*test.*` _RegEx_ used for the request mapping (whether not specified the route will be match to every request)<br>
 `route.1.enabled=true`<br>
+
+## Configure _Dynamic Certificate_
