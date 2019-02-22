@@ -44,17 +44,22 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 <br>
 
 ## Configure a _Dynamic Certificate_ for a Backend
-Carapace Proxy features an [ACME](https://en.wikipedia.org/wiki/Automated_Certificate_Management_Environment) client that allows you to __automatically__ manage _dynamic certificates_ for configured backends, by a manager that takes care of performing all necessary steps needed to issue and renew all certificates from [Let's Encrypt (https://letsencrypt.org/) CA.
+Carapace Proxy features an [ACME](https://en.wikipedia.org/wiki/Automated_Certificate_Management_Environment) client that allows you to __automatically__ manage _dynamic certificates_ for configured backends, by a manager that takes care of performing all necessary steps needed to issue and renew all certificates from the [Let's Encrypt](https://letsencrypt.org/) CA.
 <br>
 
-__IMPORTANT:__ Before go ahead it's fortly reccomended you to see [Let's Encrypt Rate Limits Policy](https://letsencrypt.org/docs/rate-limits/)
+__IMPORTANT:__ Before go ahead and configure Carapace to manage dynamic certificates, we suggest you to read [Let's Encrypt Rate Limits Policy](https://letsencrypt.org/docs/rate-limits/).
+<br>
 
-    Attivazione/disabilitazione DynamicCertificatesManager (da file di configurazione caricato all'avvio del servizio)
-    dynamiccertificatesmanager.period= #0 - disattivato (default);  >0 - attivato con periodo di esecuzione pari a quello specificato
+### Enabling Carapace to manage Dynamic Certificates
+By default dynamic certificates management is disabled. To enable it, you need to set an execution period > 0 for the _Dynamic Certificates Manager_ as follow:<br>
+`dynamiccertificatesmanager.period=30`    # period in seconds
+<br>
 
-    Dimensione chiavi dominii (da file di configurazione caricato all'avvio del servizio)
-    dynamiccertificatesmanager.keypairssize= # dimensione in byte (default 2048)
+Once enabled, you can specify the size (bytes) of the Key Pairs (Public + Private keys) generated to perform certificate signing for a specific domain (default value is 2048).<br>
+`dynamiccertificatesmanager.keypairssize= # dimensione in byte (default 2048)`
+<br>
 
-    Configurazione dominii da gestire
+Finally, all you need to do is setup the hostnames for those you want to get a dynamic certificate:
+Configurazione dominii da gestire
     certificate.i.hostname= #dominio da registrater
     certificate.i.isdynamic= #true | false(default)
