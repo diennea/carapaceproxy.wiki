@@ -53,16 +53,15 @@ __IMPORTANT:__ Before go ahead and configure Carapace to manage dynamic certific
 ### Enabling Carapace to manage Dynamic Certificates
 By default dynamic certificates management is disabled. To enable it, you need to set an execution period > 0 for the _Dynamic Certificates Manager_ as follow:
 <br>
-`dynamiccertificatesmanager.period=30`    in seconds
-<br>
+`dynamiccertificatesmanager.period=30`    in seconds<br>
 
 Once enabled, you can specify the size (bytes) of the Key Pairs (Public + Private keys) generated to perform certificate signing for a specific domain (default value is 2048):
 <br>
-`dynamiccertificatesmanager.keypairssize=1024`    size in bytes    
-<br>
+`dynamiccertificatesmanager.keypairssize=1024`    size in bytes<br>
 
 Finally, all you need to do is setup the hostnames for those you want manage a dynamic certificate:
 <br>
 `certificate.i.hostname=backend_domain`
+<br>
 `certificate.i.dynamic=true`    default false
 <br>
