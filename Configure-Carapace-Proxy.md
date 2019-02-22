@@ -32,7 +32,7 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 
 ### 3. Action setup
 `action.1.id=action1` id to use in the _Route_ definition<br>
-`action.1.type=cache` type of the action (for all types see [Main Contents and Concepts of Carapace Proxy](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy))<br>
+`action.1.type=cache` type of the action (for all types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))<br>
 `action.1.director=director1` id of the director to use<br>
 `action.1.enabled=true`<br>
 
