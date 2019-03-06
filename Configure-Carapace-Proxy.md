@@ -65,3 +65,7 @@ Finally, all you need to do is setup the hostnames for those you want manage a d
 <br>
 `certificate.i.dynamic=true`    default false
 <br>
+
+## Configure connections management
+One of the most important properties you may need to set up whether you want to drive a great amount of connections to the backends is __maxconnectionsperendpoint__. By default the value is __10__ and whether you want to change it you need to define it as follow:
+`connectionsmanager.maxconnectionsperendpoint=100`
