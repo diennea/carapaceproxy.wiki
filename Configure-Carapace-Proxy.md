@@ -20,10 +20,10 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 
 ### 1. Backend setup
 `backend.1.id=localhost:8086`    id to use in the _Director_ definition<br>
+`backend.1.enabled=true`<br>
 `backend.1.host=localhost`<br>
 `backend.1.port=8086`<br>
 `backend.1.probePath=/tomcatstatus/up`    path where the proxy looks up to check the backend reachability<br>
-`backend.1.enabled=true`<br>
 
 ### 2. Director setup
 `director.1.id=director1`    id to use in the _Action_ definition<br>
