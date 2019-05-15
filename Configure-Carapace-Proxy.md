@@ -39,7 +39,7 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 ### 4. Route setup
 `route.1.id=route1`<br>
 `route.1.action=action1`    id of the _Action_ to perform<br>
-`route.1.match=regexp .*test.*`    _RegEx_ used for the request mapping (whether not specified the route will be match to every request)<br>
+`route.1.match= ~ ".*test.*"`    _RegEx_ used for the request mapping (whether not specified the route will be match to every request. For a deeply understending of **matchers** see [Matching Expression Language](https://github.com/diennea/carapaceproxy/wiki/Matching-Expression-Language) section)<br>
 `route.1.enabled=true`
 <br>
 
