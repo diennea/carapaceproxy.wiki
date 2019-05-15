@@ -6,10 +6,10 @@ Carapace features the possibility to be used in cluster mode, with multiple repl
 First of all, configure the file **server.properties** as this sample [cluster.properties](https://github.com/diennea/carapaceproxy/blob/master/carapace-server/src/main/resources/conf/cluster.properties), in order to use tell the service to run as a single peer of a cluster, configuring the unique **peer.id**, the connection string to ZooKeeper and the Bookkeeper properties to be used by the HerdDB database.
 
 ## Carapace Cluster Setup
-Once configured the **server.properties** file, the service has to be replicated in each machine you want to be a peer of the cluster. Once done, the just start the Zookeeper service by running:
+Once configured the **server.properties** file, the service has to be replicated in each machine you want to be a peer of the cluster, and launch a single instance of the Zookeeper service (in just one peer) by running:
 
 `service zookeeper start`
 
-Finally, for each Caracace instance you've installed, you just need to launch:
+Finally, for each Caracace instance you've installed, launch:
 
 `service server start`
