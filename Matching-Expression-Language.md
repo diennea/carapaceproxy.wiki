@@ -10,8 +10,8 @@ Each property has to be specified as
 
 ### Operators
 Right now, available operators are:
-* Equal comparator **= "VALUE"**
-* Regular Expression comparator **\~ "VALUE"**
+* Equals operator **= "VALUE"**
+* Regular Expression operator **\~ "VALUE"**
 * Boolean operator **and**
 * Boolean operator **or**
 * Boolean operator **not**
