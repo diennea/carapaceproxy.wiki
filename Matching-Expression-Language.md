@@ -9,13 +9,13 @@ Each property has to be specified as
 `request.PROPERTY_NAME`
 
 ### Operators
-Right now, available operator are:
-* Equal comparator *=*
-* Regular Expression comparator *~*
-* Boolean operator *and*
-* Boolean operator *or*
-* Boolean operator *not*
-* Parentheses*(* *)*
+Right now, available operators are:
+* Equal comparator **= "VALUE"**
+* Regular Expression comparator **~ "VALUE"**
+* Boolean operator **and**
+* Boolean operator **or**
+* Boolean operator **not**
+* Parentheses **(** **)**
 
 ## HTTP Request properties managed
 ### HTTP URI
