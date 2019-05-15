@@ -3,4 +3,4 @@
 ## Table of Contents
 * [Main Contents and Concepts of Carapace Proxy](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy)
 * [Configure Carapace Proxy](https://github.com/diennea/carapaceproxy/wiki/Configure-Carapace-Proxy)
-
+* [Clustering Carapace Proxy](https://github.com/diennea/carapaceproxy/wiki/Clustering-Carapace-Proxy)
