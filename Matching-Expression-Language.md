@@ -1,6 +1,22 @@
 # Expression Language for Matching Conditions
 In Carapace configuration, properties like **route** and **filter** features a field **match** for defining whether to apply what defined. The way you can define whether to apply a route or a filter is by an **integrated expression language** built just to define **matching conditions** about incoming request properties like **uri**, **headers**, **method** etc. In this section will be exposed the *Matching Expression Language* to be used within **matchers**, a bounch of request properties that can be managed with it toghether with some examples.
 
+## Syntax of the Expression Language
+The expression language just allows *boolean* expression by composing comparing conditions beetween constant values and the Request properties.
+
+### Request Properties
+Each property has to be specified as
+`request.PROPERTY_NAME`
+
+### Operators
+Right now, available operator are:
+* Equal comparator *=*
+* Regular Expression comparator *~*
+* Boolean operator *and*
+* Boolean operator *or*
+* Boolean operator *not*
+* Parentheses*(* *)*
+
 ## HTTP Request properties managed
 ### HTTP URI
 `request.uri ~ ".*\.css"` <br>
@@ -23,5 +39,5 @@ In Carapace configuration, properties like **route** and **filter** features a f
 `not request.headers.user-agent = "explorer"`<br>
 
 ## Other properties managed
-### Listener addressHeaders
+### Listener Address
 `listener.address = "localhost:8080"`
