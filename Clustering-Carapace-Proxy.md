@@ -7,6 +7,9 @@ First of all, configure the file **server.properties** as this sample [cluster.p
 
 ## Carapace Cluster Setup
 Once configured the **server.properties** file, the service has to be replicated in each machine you want to be a peer of the cluster. Once done, the just start the Zookeeper service by running:
+
 `service zookeeper start`
+
 Finally, for each Caracace instance you've installed, you just need to launch:
+
 `service server start`
