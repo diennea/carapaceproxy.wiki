@@ -10,7 +10,7 @@ Most important properties to configure are:
 * the **zkAddress**, for ZooKeeper Service connection
 * the Bookkeeper properties used by the HerdDB database
 
-**NB:** Whether you want to setup a cluster on a single machine, you need to set different port numbers for every instance of Carapace Admin and embedded HerdDB, together with an offeset for proxy Listeners:<br>
+**NB:** Whether you want to setup a cluster on a single machine, you need to set different port numbers for every instance of Carapace Admin and embedded HerdDB, together with an offeset for proxy Listeners:
 `listeners.offset.port=10`
 
 ## Carapace Cluster Setup & Startup
