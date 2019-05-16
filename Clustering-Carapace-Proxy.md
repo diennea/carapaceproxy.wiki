@@ -10,6 +10,9 @@ Most important properties to configure are:
 * the **zkAddress**, for ZooKeeper Service connection
 * the Bookkeeper properties used by the HerdDB database
 
+**NB:** Whether you want to setup a cluster on a single machine, you need to set different port numbers for every instance of Carapace Admin and Embedded Bookeeper, toghether with an offeset for proxy Listeners:<br>
+`listeners.offset.port=10`
+
 ## Carapace Cluster Setup & Startup
 Once configured the **server.properties** file, the service has to be replicated in each machine you want to be a peer of the cluster just by copy-pasting the service directory.
 
