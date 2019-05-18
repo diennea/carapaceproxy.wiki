@@ -9,14 +9,14 @@ For an example of static-configuration file see [server.properties](https://gith
 
 ## Dynamic configuration
 The configuration is named _dynamic_ whenever the server is running and you submit a new configuration (by the REST API exposed, performing a POST request to _api/config/apply_ with the configuration you want to apply) or edit the current one by the _Admin UI > Configuration_.
-For an example of dynamic-configuration file see [server.db.dynamic.properties](https://github.com/diennea/carapaceproxy/blob/master/carapace-server/src/main/resources/conf/server.db.dynamic.properties).
+For an example of dynamic-configuration file see [server.dynamic.properties](https://github.com/diennea/carapaceproxy/blob/master/carapace-server/src/main/resources/conf/server.dynamic.properties).
 
 ## Configure a Backend mapping
 To proxy a defined _Listener_ to a specified _Backend_ you need to setup the configuration as follow:
 1. Add the [Backend](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#backends).
 2. Add a [Director](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#directors) that points to the backend.
 3. Add an [Action](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#actions) of type _proxy_ or _cache_, depending on whether you want to cache static resources or not, and pointing to the director created above.
-4. Add a [Route](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#routes) to map each request that matches a specified _regexp_ to the defined action.
+4. Add a [Route](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#routes) to map each request that matches the _matching condition_ specified to the defined action.
 
 ### 1. Backend setup
 `backend.1.id=localhost:8086`    id to use in the _Director_ definition<br>
