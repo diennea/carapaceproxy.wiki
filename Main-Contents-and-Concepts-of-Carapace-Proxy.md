@@ -8,7 +8,7 @@ You need to configure them by specifying the host and port where to listen for.
 
 ## Routes
 Routes are the way you tell the proxy what to do when an incoming connection (at a Listener) is established.
-Each route defines an _url-pattern_ used to match the incoming http request and the _action_ to perform in response to the request.
+Each route defines a *matcher* used to map incoming http requests to the proper _action_ to perform, according to a set of rules (_matching conditions_) we want the Request properties applyied to. More details about 
 
 ## Actions
 Up to now 5 different types of Actions exist:
@@ -16,7 +16,7 @@ Up to now 5 different types of Actions exist:
 * **acme-challenge**: a "kind of" static action but used to serve the _acme challenge token_ used by the _Let's Encrypt_ service in order to perform required HTTP challenges in dynamic certificates issuing;
 * **proxy**: used to redirect the incoming connection to the first available _backend_ from those specified by the action _director_;
 * **cache**: like _proxy_ action but with "cache resources" management. Up to now cached resources are images (_png, gif, jpg, jpeg_), scripts (_js_), stylesheets (_css_) and fonts (_woff2_).
-* **redirect**: used to perferom an HTTP Redirect for the incoming connection to a specified host and/or port and/or path. By this kind of action you can also force non secure connections redirection to secure ones.
+* **redirect**: used to perferom an HTTP Redirect for the incoming connection to a specified _host_ and/or _port_ and/or _uri_. By this kind of action you can also force _non secure_ connections redirection to _secure_ ones.
 
 By default, whether you do not want/need to define your own _actions_, Carapace provides a basic set of most commonly used:
 * **proxy-all**: type _proxy_ and _default director_ (*);
