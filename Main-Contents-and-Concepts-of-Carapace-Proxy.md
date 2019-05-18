@@ -8,7 +8,7 @@ You need to configure them by specifying the host and port where to listen for.
 
 ## Routes
 Routes are the way you tell the proxy what to do when an incoming connection (at a Listener) is established.
-Each route defines a *matcher* used to map incoming http requests to the proper _action_ to perform, according to a set of rules (_matching conditions_) over some Request properties.
+Each route features a *match* property for mapping incoming http requests to the proper _action_ we want to be perform, according to a set of rules (_matching conditions_) we define over some properties of the Request.
 
 For more details about composing _matching conditions_ see [Matching Expression Language](https://github.com/diennea/carapaceproxy/wiki/Matching-Expression-Language).
 
