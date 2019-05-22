@@ -2,7 +2,11 @@
 Carapace allows you to customize requests (from clients to Carapace, before server forwarding) and responses (from backends to Carapace, before client forwarding) by adding, removing or setting HTTP Headers.
 
 ## HTTP Response Headers
-In Carapacee configuration you can define which headers to manage for HTTP Responses as follow:
+In order to manage HTTP Responses headers all you need to do is:
+1.  define headers to manage
+2.  link defined headers to the actions you want all responses from has the headers
+
+In Carapace configuration you can define which headers to manage as follow:
 
 `header.i.id = HEADER_ID` id to reference in configuration<br>
 `header.i.name = HEADER_NAME` standard header name<br>
