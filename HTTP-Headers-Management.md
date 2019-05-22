@@ -10,6 +10,7 @@ In Carapacee configuration you can specify which headers to manage as follow:
 `header.i.mode = set|add|remove` to override (set), append (add) the header value or remove it
 
 Once done, in order to apply defined headers to HTTP Responses you only need to reference them in the actions with:
+
 `action.i.headers = HEADER_ID1,HEADER_ID2` ids of configured headers<br>
 
 
