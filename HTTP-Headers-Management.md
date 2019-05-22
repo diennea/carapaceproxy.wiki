@@ -31,3 +31,7 @@ By default disabled, it can be enabled in Carapace configuration by setting `map
 
 
 ## HTTP Request Headers
+filter.1.match
+filter.1.type = add-x-forwarded-for | match-user-regexp | 'match-user-regexp'
+filter.1.param
+filter.1.regexp
