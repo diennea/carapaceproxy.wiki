@@ -19,7 +19,7 @@ Once done, in order to apply defined headers to HTTP Responses you only need to 
 
 `action.i.headers = HEADER_ID1,HEADER_ID2`
 
-### Debug headers
+### Debugging header
 For debbugging reasons, there is a built-in header that can be add to all responsens to show selected route, action, director and backend:
 
 `X-Proxy_Path: id_selected_route;id_selected_action;id_selected_director;id_selected_backend`
