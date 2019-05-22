@@ -17,7 +17,7 @@ Right now, available operators are:
 * Boolean operator **not**
 * Parentheses **(** **)**
 
-## HTTP Request properties managed
+## HTTP Request properties
 ### HTTP URI
 `request.uri ~ ".*\.css"` <br>
 `request.uri = "/index.html"`
@@ -38,6 +38,6 @@ Right now, available operators are:
 `request.headers.cookie ~ ".*userid.*"`<br>
 `not request.headers.user-agent = "explorer"`<br>
 
-## Other properties managed
+## Other properties
 ### Listener Address
 `listener.address = "localhost:8080"`
