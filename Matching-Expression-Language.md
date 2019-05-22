@@ -1,7 +1,7 @@
 # Expression Language for Matching Conditions
 In Carapace configuration, properties like **route** and **filter** features a field **match** for defining whether to apply what defined. The way you can define whether to apply a route or a filter is by an **integrated expression language** built just to define **matching conditions** about incoming request properties like **uri**, **headers**, **method** etc. In this section will be exposed the *Matching Expression Language* to be used within **matchers**, a bounch of request properties that can be managed with it toghether with some examples.
 
-## Syntax of the Expression Language
+## Expression Language Syntax 
 The expression language just allows *boolean* expression by composing comparing conditions between constant values and the Request properties.
 
 ### Request Properties
