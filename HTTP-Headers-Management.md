@@ -3,10 +3,11 @@ Carapace allows you to customize requests (from clients to Carapace, before serv
 
 ## HTTP Response Headers
 In Carapacee configuration you can specify which headers to manage as follow:
+
 `
-header.i.id=HEADER_ID # id to be referenced in configuration
-header.i.name=HEADER_NAME # standard header name
-header.i.value=HEADER_VALUE # value of the header
+header.i.id=HEADER_ID # id to be referenced in configuration <br>
+header.i.name=HEADER_NAME # standard header name <br>
+header.i.value=HEADER_VALUE # value of the header <br>
 header.i.mode= set|add|remove # to override the header value (set), append (add) or remove
 `
 
