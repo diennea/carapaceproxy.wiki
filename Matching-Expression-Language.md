@@ -41,3 +41,8 @@ Right now, available operators are:
 ## Other properties
 ### Listener Address
 `listener.address = "localhost:8080"`
+
+## Use Cases:
+We want to redirect all non secure (HTTP) GET Requests for path "/index.html" to secure ones. To do so the *matching condition* we need to use is:
+
+`route.0.match=not secure and request.uri ~ "/index.html" and request.method = "GET"`
