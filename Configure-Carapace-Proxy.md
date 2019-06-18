@@ -1,4 +1,6 @@
 # Carapace Configurations
+Carapace configuration consists of _standard java .properties files_, containing a set of key-value pairs following the syntax `entityname.index.propertyname=value`. For each property, the `index`defines, for same `entity`, the application priority during configuration loading.
+
 The Carapace Proxy configuration can be performed in actually two ways:
 * Before starting the service, by a _static configuration file_ that Carapace automatically loads.
 * With server up, applying a new configuration (named _dynamic_) with the REST API exposed or by editing the current one in the _Admin UI > Configuration_.
@@ -14,9 +16,14 @@ For an example of dynamic-configuration file see [server.dynamic.properties](htt
 # Dynamic Configuration in Depth
 Follow all things you can customize at runtime in the dynamic configuration.
 
-## Configure a Backend mapping
+## Backends
+`backend.1.id=unique_id_for_the_backend`<br>
+`backend.1.enabled=true|false`<br>
+`backend.1.host=hostname`<br>
+`backend.1.port=port`<br>
+`backend.1.probePath=/tomcatstatus/up`    path where the proxy looks up to check the backend reachability<br>
 
-## _Dynamic Certificate_ for a Backend
+## _Dynamic Certificates_
 Carapace Proxy features an [ACME](https://en.wikipedia.org/wiki/Automated_Certificate_Management_Environment) client that allows you to __automatically__ manage _dynamic certificates_ for configured backends, by a manager that takes care of performing all necessary steps needed to issue and renew all certificates from the [Let's Encrypt](https://letsencrypt.org/) CA.
 <br>
 
