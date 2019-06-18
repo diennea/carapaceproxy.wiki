@@ -13,7 +13,7 @@ Each route features a *match* property for mapping incoming http requests to the
 For more details about composing _matching conditions_ see [Matching Expression Language](https://github.com/diennea/carapaceproxy/wiki/Matching-Expression-Language).
 
 ## Actions
-Up to now 5 different types of Actions exist:
+Up to now 4 different types of Actions exist:
 * **static**: used to serve a static resource (file);
 * **proxy**: used to redirect the incoming connection to the first available _backend_ from those specified by the action _director_;
 * **cache**: like _proxy_ action but with "cache resources" management. Up to now cached resources are images (_png, gif, jpg, jpeg_), scripts (_js_), stylesheets (_css_) and fonts (_woff2_).
