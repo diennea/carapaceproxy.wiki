@@ -16,7 +16,7 @@ Most important properties to configure are:
 ## Carapace Cluster Setup & Startup
 Once configured the **server.properties** file, the service has to be replicated in each machine you want to be a peer of the cluster just by copy-pasting the service directory.
 
-Once done, you just need to launch the Zookeeper service by running, on a single peer (this for a "single-machine-cluster"):
+Once done, you just need to launch the Zookeeper service by running, on a single peer (this just for a "single-machine-cluster", for a multi-machine-cluster you need to start a standalone Zookkeeper Service):
 
 `service zookeeper start`
 
