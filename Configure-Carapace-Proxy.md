@@ -43,11 +43,17 @@ listener.2.ssl=true
 ## Actions
 `action.1.id=action-1` unique id for the action<br>
 `action.1.type=cache` type of the action (for all the available action types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))<br>
-`action.1.director=director-1` id of the director to use (only for actions of type _cache_ or _proxy_)<br>
 `action.1.enabled=true|false`<br>
 
+In addition to this basic properties, depending on the type there are other properties to setup.
+### Action Static
+### Action Proxy and Cache
+`action.1.director=director-1` id of the director to use (only for actions of type _cache_ or _proxy_)<br>
+
+### Action Redirect
+
 ## Routes
-`route.1.id=route-1`unique id for the route<br>
+`route.1.id=route-1` unique id for the route<br>
 `route.1.enabled=true|false`<br>
 `route.1.action=action-1` id of the _Action_ to perform<br>
 `route.1.match= ~ ".*test.*"` _RegEx_ used for the request mapping (whether not specified the route will be match to every request. For a deeply understending of **matchers** see [Matching Expression Language](https://github.com/diennea/carapaceproxy/wiki/Matching-Expression-Language) section)
