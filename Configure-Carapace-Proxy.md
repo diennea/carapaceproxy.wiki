@@ -22,7 +22,7 @@ Follow all things you can customize at runtime in the dynamic configuration.
 `listener.1.enabled=true|false`<br>
 `listener.1.ocps=true|false`<br>
 `listener.1.ssl=true|false`<br>
-`listener.1.defaultcertificate=certificate-1<br> id of the certificate to use for incoming requests to this listener
+`listener.1.defaultcertificate=certificate-1`<br> id of the certificate to use for incoming requests to this listener
 
 ## Backends
 `backend.1.id=backend-1` unique id for the backend<br>
