@@ -1,5 +1,6 @@
 # Carapace Configurations
-Carapace configuration consists of _standard java .properties files_, containing a set of key-value pairs following the syntax `entityname.index.propertyname=value`. For each property, the `index`defines, for same `entity`, the application priority during configuration loading.
+Carapace configuration consists of _standard java .properties files_, containing a set of key-value pairs following the syntax `entityname.index.propertyname=value`.<br>
+For each property, the `index`defines, for same `entity`, the application priority during configuration loading.
 
 The Carapace Proxy configuration can be performed in actually two ways:
 * Before starting the service, by a _static configuration file_ that Carapace automatically loads.
@@ -17,12 +18,12 @@ For an example of dynamic-configuration file see [server.dynamic.properties](htt
 Follow all things you can customize at runtime in the dynamic configuration.
 
 ## Listeners
-`listener.1.host=0.0.0.0`<br> address where to listen at
+`listener.1.host=0.0.0.0`address where to listen at<br>
 `listener.1.port=8080`<br>
 `listener.1.enabled=true|false`<br>
 `listener.1.ocps=true|false`<br>
 `listener.1.ssl=true|false`<br>
-`listener.1.defaultcertificate=certificate-1`<br> id of the certificate to use for incoming requests to this listener
+`listener.1.defaultcertificate=certificate-1` id of the certificate to use for incoming requests to this listener<br>
 
 ## Backends
 `backend.1.id=backend-1` unique id for the backend<br>
@@ -39,21 +40,32 @@ Follow all things you can customize at runtime in the dynamic configuration.
 ## Actions
 `action.1.id=action-1` unique id for the action<br>
 `action.1.enabled=true|false`<br>
-`action.1.type=cache` type of the action (for all the available action types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))<br>
+`action.1.type=cache` type of the action (for all the available action types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))
 
-In addition to this basic properties, depending on the type there are other properties to setup.
+In addition to this basic properties, depending on the type of the action there are other properties to setup.
 ### Action Static
+`action.1.file=file path-to-file` path to the file to serve as static resource
+
 ### Action Proxy and Cache
-`action.1.director=director-1` id of the director to use (only for actions of type _cache_ or _proxy_)<br>
+`action.1.director=director-1` id of the director to use
 
 ### Action Redirect
+`action.1.code=307` HTTPS code to use in the redirect response<br>
+
+To perform *absolute* redirects:<br>
+`action.1.redirect.location=http://localhost:8080/index0.html`
+
+To perform *relative* redirects:<br>
+`action.1.redirect.proto=http|https`<br>
+`action.1.redirect.host=192.0.0.1`<br>
+`action.4.redirect.port=1234`<br>
+`action.1.redirect.path=/index.html`<br>
 
 ## Routes
 `route.1.id=route-1` unique id for the route<br>
 `route.1.enabled=true|false`<br>
 `route.1.action=action-1` id of the _Action_ to perform<br>
 `route.1.match= ~ ".*test.*"` _RegEx_ used for the request mapping (whether not specified the route will be match to every request. For a deeply understending of **matchers** see [Matching Expression Language](https://github.com/diennea/carapaceproxy/wiki/Matching-Expression-Language) section)
-<br>
 
 ## Static Certificates
 certificate.1.hostname=*
