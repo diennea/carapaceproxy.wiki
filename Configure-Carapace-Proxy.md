@@ -17,16 +17,13 @@ For an example of dynamic-configuration file see [server.dynamic.properties](htt
 Follow all things you can customize at runtime in the dynamic configuration.
 
 ## Listeners
-listener.1.enabled=true
-listener.1.host=0.0.0.0
-listener.1.port=8089
-listener.1.ssl=false
-listener.2.defaultcertificate=*
-listener.2.enabled=true
-listener.2.host=0.0.0.0
-listener.2.ocps=true
-listener.2.port=4089
-listener.2.ssl=true
+`listener.1.host=0.0.0.0`
+`listener.1.port=8089`
+`listener.1.enabled=true|false`
+`listener.1.ocps=true|false`
+`listener.1.ssl=true|false`
+`listener.1.defaultcertificate=*
+
 
 ## Backends
 `backend.1.id=backend-1` unique id for the backend<br>
@@ -37,13 +34,13 @@ listener.2.ssl=true
 
 ## Directors
 `director.1.id=director-1` unique id for the director<br>
-`director.1.backends=backend-1,backend-2,...,backend-n` set of comma separated backends id<br>
 `director.1.enabled=true|false`<br>
+`director.1.backends=backend-1,backend-2,...,backend-n` set of comma separated backends id<br>
 
 ## Actions
 `action.1.id=action-1` unique id for the action<br>
-`action.1.type=cache` type of the action (for all the available action types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))<br>
 `action.1.enabled=true|false`<br>
+`action.1.type=cache` type of the action (for all the available action types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))<br>
 
 In addition to this basic properties, depending on the type there are other properties to setup.
 ### Action Static
@@ -58,6 +55,11 @@ In addition to this basic properties, depending on the type there are other prop
 `route.1.action=action-1` id of the _Action_ to perform<br>
 `route.1.match= ~ ".*test.*"` _RegEx_ used for the request mapping (whether not specified the route will be match to every request. For a deeply understending of **matchers** see [Matching Expression Language](https://github.com/diennea/carapaceproxy/wiki/Matching-Expression-Language) section)
 <br>
+
+## Static Certificates
+certificate.1.hostname=*
+certificate.1.sslcertfile=conf/localhost.p12
+certificate.1.sslcertfilepassword=testproxy
 
 ## _Dynamic Certificates_
 Carapace Proxy features an [ACME](https://en.wikipedia.org/wiki/Automated_Certificate_Management_Environment) client that allows you to __automatically__ manage _dynamic certificates_ for configured backends, by a manager that takes care of performing all necessary steps needed to issue and renew all certificates from the [Let's Encrypt](https://letsencrypt.org/) CA.
