@@ -23,7 +23,7 @@ Follow all things you can customize at runtime in the dynamic configuration.
 `listener.1.enabled=true|false`<br>
 `listener.1.ocps=true|false`<br>
 `listener.1.ssl=true|false`<br>
-`listener.1.defaultcertificate=certificate-1` id of the certificate to use for incoming requests to this listener<br>
+`listener.1.defaultcertificate=certificate-1` id of the certificate to use as default whether none certificate has been setup<br>
 
 ## Backends
 `backend.1.id=backend-1` unique id for the backend<br>
@@ -69,9 +69,9 @@ To perform *relative* redirects:<br>
 `route.1.match= ~ ".*test.*"` _RegEx_ used for the request mapping (whether not specified the route will be match to every request. For a deeply understending of **matchers** see [Matching Expression Language](https://github.com/diennea/carapaceproxy/wiki/Matching-Expression-Language) section)
 
 ## Static Certificates
-certificate.1.hostname=*
-certificate.1.sslcertfile=conf/localhost.p12
-certificate.1.sslcertfilepassword=testproxy
+`certificate.1.hostname=domain`<br> domain/id of the certificate
+`certificate.1.sslcertfile=conf/localhost.p12` path to certificate file<br>
+`certificate.1.sslcertfilepassword=testproxy` password of the PKCS12 keystore
 
 ## _Dynamic Certificates_
 Carapace Proxy features an [ACME](https://en.wikipedia.org/wiki/Automated_Certificate_Management_Environment) client that allows you to __automatically__ manage _dynamic certificates_ for configured backends, by a manager that takes care of performing all necessary steps needed to issue and renew all certificates from the [Let's Encrypt](https://letsencrypt.org/) CA.
