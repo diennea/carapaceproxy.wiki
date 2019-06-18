@@ -11,6 +11,11 @@ For an example of static-configuration file see [server.properties](https://gith
 The configuration is named _dynamic_ whenever the server is running and you submit a new configuration (by the REST API exposed, performing a POST request to _api/config/apply_ with the configuration you want to apply) or edit the current one by the _Admin UI > Configuration_.
 For an example of dynamic-configuration file see [server.dynamic.properties](https://github.com/diennea/carapaceproxy/blob/master/carapace-server/src/main/resources/conf/server.dynamic.properties).
 
+# Static Configuration
+This section contains all things you can customize in the static configuration.
+## TODO: list of what has to be configured in static config
+# Dynamic Configuration
+This section contains all things you can customize in the dynamic configuration.
 ## Configure a Backend mapping
 To proxy a defined _Listener_ to a specified _Backend_ you need to setup the configuration as follow:
 1. Add the [Backend](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#backends).
