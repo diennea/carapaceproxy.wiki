@@ -40,7 +40,8 @@ Follow all things you can customize at runtime in the dynamic configuration.
 ## Actions
 `action.1.id=action-1` unique id for the action<br>
 `action.1.enabled=true|false`<br>
-`action.1.type=cache` type of the action (for all the available action types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))
+`action.1.type=cache` type of the action (for all the available action types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))<br>
+`action.1.headers=header-1,header-2,...header-n` set of comma separated headers id (for more details see [HTTP Headers Management](https://github.com/diennea/carapaceproxy/wiki/HTTP-Headers-Management))
 
 In addition to this basic properties, depending on the type of the action there are other properties to setup.
 ### Action Static
