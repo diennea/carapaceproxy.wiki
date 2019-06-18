@@ -7,7 +7,7 @@ First of all, configure the file **server.properties** as this sample [cluster.p
 
 Most important properties to configure are:
 * a unique **peer.id**
-* the **zkAddress**, for ZooKeeper Service connection
+* the list of **zkAddress**, for ZooKeeper Service connection
 * the Bookkeeper properties used by the HerdDB database
 
 **NB:** Whether you want to setup a cluster on a single machine, you need to set different port numbers for every instance of Carapace Admin, embedded HerdDB, and an offset for proxy Listeners:
