@@ -12,7 +12,7 @@ The configuration is named _dynamic_ whenever the server is running and you subm
 For an example of dynamic-configuration file see [server.dynamic.properties](https://github.com/diennea/carapaceproxy/blob/master/carapace-server/src/main/resources/conf/server.dynamic.properties).
 
 # Dynamic Configuration in Depth
-This section contains all things you can customize in the dynamic configuration.
+Follow all things you can customize at runtime in the dynamic configuration.
 ## Backend mapping
 To proxy a defined _Listener_ to a specified _Backend_ you need to setup the configuration as follow:
 1. Add the [Backend](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#backends).
