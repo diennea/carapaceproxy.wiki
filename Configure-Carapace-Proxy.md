@@ -68,8 +68,8 @@ To perform *relative* redirects:<br>
 `route.1.action=action-1` id of the _Action_ to perform<br>
 `route.1.match= ~ ".*test.*"` _RegEx_ used for the request mapping (whether not specified the route will be match to every request. For a deeply understending of **matchers** see [Matching Expression Language](https://github.com/diennea/carapaceproxy/wiki/Matching-Expression-Language) section)
 
-## Static Certificates
-`certificate.1.hostname=domain`<br> domain/id of the certificate
+## Static Certificates (stored as a file)
+`certificate.1.hostname=domain` domain/id of the certificate<br>
 `certificate.1.sslcertfile=conf/localhost.p12` path to certificate file<br>
 `certificate.1.sslcertfilepassword=testproxy` password of the PKCS12 keystore
 
