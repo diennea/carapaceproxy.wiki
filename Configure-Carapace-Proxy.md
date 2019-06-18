@@ -16,12 +16,42 @@ For an example of dynamic-configuration file see [server.dynamic.properties](htt
 # Dynamic Configuration in Depth
 Follow all things you can customize at runtime in the dynamic configuration.
 
+## Listeners
+listener.1.enabled=true
+listener.1.host=0.0.0.0
+listener.1.port=8089
+listener.1.ssl=false
+listener.2.defaultcertificate=*
+listener.2.enabled=true
+listener.2.host=0.0.0.0
+listener.2.ocps=true
+listener.2.port=4089
+listener.2.ssl=true
+
 ## Backends
-`backend.1.id=unique_id_for_the_backend`<br>
+`backend.1.id=backend-1` unique id for the backend<br>
 `backend.1.enabled=true|false`<br>
 `backend.1.host=hostname`<br>
 `backend.1.port=port`<br>
-`backend.1.probePath=/tomcatstatus/up`    path where the proxy looks up to check the backend reachability<br>
+`backend.1.probePath=/tomcatstatus/up` path where the proxy looks up to check the backend reachability<br>
+
+## Directors
+`director.1.id=director-1` unique id for the director<br>
+`director.1.backends=backend-1,backend-2,...,backend-n` set of comma separated backends id<br>
+`director.1.enabled=true|false`<br>
+
+## Actions
+`action.1.id=action-1` unique id for the action<br>
+`action.1.type=cache` type of the action (for all the available action types see [here](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#Actions))<br>
+`action.1.director=director-1` id of the director to use (only for actions of type _cache_ or _proxy_)<br>
+`action.1.enabled=true|false`<br>
+
+## Routes
+`route.1.id=route-1`unique id for the route<br>
+`route.1.enabled=true|false`<br>
+`route.1.action=action-1` id of the _Action_ to perform<br>
+`route.1.match= ~ ".*test.*"` _RegEx_ used for the request mapping (whether not specified the route will be match to every request. For a deeply understending of **matchers** see [Matching Expression Language](https://github.com/diennea/carapaceproxy/wiki/Matching-Expression-Language) section)
+<br>
 
 ## _Dynamic Certificates_
 Carapace Proxy features an [ACME](https://en.wikipedia.org/wiki/Automated_Certificate_Management_Environment) client that allows you to __automatically__ manage _dynamic certificates_ for configured backends, by a manager that takes care of performing all necessary steps needed to issue and renew all certificates from the [Let's Encrypt](https://letsencrypt.org/) CA.
