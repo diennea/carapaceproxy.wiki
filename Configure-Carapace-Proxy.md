@@ -1,4 +1,4 @@
-# Intro
+# Carapace Configurations
 The Carapace Proxy configuration can be performed in actually two ways:
 * Before starting the service, by a _static configuration file_ that Carapace automatically loads.
 * With server up, applying a new configuration (named _dynamic_) with the REST API exposed or by editing the current one in the _Admin UI > Configuration_.
@@ -11,12 +11,9 @@ For an example of static-configuration file see [server.properties](https://gith
 The configuration is named _dynamic_ whenever the server is running and you submit a new configuration (by the REST API exposed, performing a POST request to _api/config/apply_ with the configuration you want to apply) or edit the current one by the _Admin UI > Configuration_.
 For an example of dynamic-configuration file see [server.dynamic.properties](https://github.com/diennea/carapaceproxy/blob/master/carapace-server/src/main/resources/conf/server.dynamic.properties).
 
-# Static Configuration
-This section contains all things you can customize in the static configuration.
-## TODO: list of what has to be configured in static config
-# Dynamic Configuration
+# Dynamic Configuration in Depth
 This section contains all things you can customize in the dynamic configuration.
-## Configure a Backend mapping
+## Backend mapping
 To proxy a defined _Listener_ to a specified _Backend_ you need to setup the configuration as follow:
 1. Add the [Backend](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#backends).
 2. Add a [Director](https://github.com/diennea/carapaceproxy/wiki/Main-Contents-and-Concepts-of-Carapace-Proxy#directors) that points to the backend.
@@ -50,7 +47,7 @@ To proxy a defined _Listener_ to a specified _Backend_ you need to setup the con
 
 ## Configure a Backend mapping
 
-## Configure a _Dynamic Certificate_ for a Backend
+## _Dynamic Certificate_ for a Backend
 Carapace Proxy features an [ACME](https://en.wikipedia.org/wiki/Automated_Certificate_Management_Environment) client that allows you to __automatically__ manage _dynamic certificates_ for configured backends, by a manager that takes care of performing all necessary steps needed to issue and renew all certificates from the [Let's Encrypt](https://letsencrypt.org/) CA.
 <br>
 
@@ -73,6 +70,6 @@ Finally, all you need to do is setup the hostnames for those you want manage a d
 `certificate.i.dynamic=true`    default false
 <br>
 
-## Configure connections management
+## Connections management
 One of the most important properties you may need to set up whether you want to drive a great amount of connections to the backends is __maxconnectionsperendpoint__. By default the value is __10__ and whether you want to change it you need to define it as follow:
 `connectionsmanager.maxconnectionsperendpoint=100`
