@@ -99,3 +99,7 @@ Finally, all you need to do is setup the hostnames for those you want manage a d
 ## Connections management
 One of the most important properties you may need to set up whether you want to drive a great amount of connections to the backends is __maxconnectionsperendpoint__. By default the value is __10__ and whether you want to change it you need to define it as follow:
 `connectionsmanager.maxconnectionsperendpoint=100`
+
+## Backend health management
+_BackendHealthManager_ takes care of monitoring backend status periodically by fetching a _probe_ from the path specified in each backend with property the `probePath`. By default the value is __0__ and whether you want to change it you need to define it as follow:
+`healthmanager.period=value_in_seconds
