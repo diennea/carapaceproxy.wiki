@@ -70,10 +70,16 @@ To perform *relative* redirects:<br>
 
 ## Static Certificates (stored as a file)
 `certificate.1.hostname=domain` domain/id of the certificate<br>
-`certificate.1.sslcertfile=conf/localhost.p12` path to certificate file<br>
-`certificate.1.sslcertfilepassword=testproxy` password of the PKCS12 keystore
+`certificate.1.file=conf/localhost.p12` path to certificate file<br>
+`certificate.1.password=testproxy` password of the PKCS12 keystore
 
-## _Dynamic Certificates_
+## Manual Certificates (stored into db)
+`certificate.1.hostname=domain` domain/id of the certificate<br>
+`certificate.1.password=testproxy` password of the PKCS12 keystore<br>
+`certificate.1.mode=manual`<br>
+*Important:* this is just the configuration for the certificate: the content has to be uploaded via the REST API.
+
+## _Acme Certificates_
 Carapace Proxy features an [ACME](https://en.wikipedia.org/wiki/Automated_Certificate_Management_Environment) client that allows you to __automatically__ manage _dynamic certificates_ for configured backends, by a manager that takes care of performing all necessary steps needed to issue and renew all certificates from the [Let's Encrypt](https://letsencrypt.org/) CA.
 <br>
 
@@ -93,7 +99,7 @@ Finally, all you need to do is setup the hostnames for those you want manage a d
 <br>
 `certificate.i.hostname=backend_domain`
 <br>
-`certificate.i.dynamic=true`    default false
+`certificate.i.mode=acme`
 <br>
 
 ## Connections management
