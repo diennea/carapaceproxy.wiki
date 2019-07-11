@@ -73,4 +73,8 @@ From now you can expect:
 
 ## Create release page on GitHub
 
+```
+git checkout $TAG
+mvn clean install -Pproduction -DskipTests 
+```
 On the Releases page upload carapace-server ZIP to the tag and add news and noteworthy for the release
