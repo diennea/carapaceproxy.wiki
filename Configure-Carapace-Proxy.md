@@ -75,8 +75,8 @@ To perform *relative* redirects:<br>
 
 ## Manual Certificates (stored into db)
 `certificate.1.hostname=domain` domain/id of the certificate<br>
-`certificate.1.password=testproxy` password of the PKCS12 keystore<br>
 `certificate.1.mode=manual`<br>
+
 **Important:** this is just the configuration for the certificate: the content has to be uploaded via the [Carapace REST API](https://github.com/diennea/carapaceproxy/wiki/Carapace-API).
 
 ## _Acme Certificates_
