@@ -41,7 +41,6 @@ mvn release:branch -DbranchName=$BRANCH_NAME -DdevelopmentVersion=$MASTER_DEVELO
 From now you can expect:
 - on master pom.xml version is MASTER_DEVELOPMENT_VERSION
 - you have a release branch named BRANCH_NAME
-- in BRANCH_NAME pom.xml version is RELEASE_DEVELOPMENT_VERSION
 
 
 ## Prepare release branch (for minor/point releases)
