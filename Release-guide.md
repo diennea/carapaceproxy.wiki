@@ -70,10 +70,10 @@ From now you can expect:
 - you have a new tag named TAG
 - in TAG version.xml is RELEASE_VERSION
 
-## Create release page on GitHub
+## Generate the artifacts and create release page on GitHub
 
 ```
 git checkout $TAG
 mvn clean install -Pproduction -DskipTests 
 ```
-On the Releases page upload carapace-server ZIP to the tag and add news and noteworthy for the release
+On the Releases page upload carapace-server ZIP to the tag and add news and noteworthy for the release.
