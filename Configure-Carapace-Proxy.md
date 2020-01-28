@@ -18,11 +18,13 @@ For an example of dynamic-configuration file see [server.dynamic.properties](htt
 Follow all things you can customize at runtime in the dynamic configuration.
 
 ## Listeners
+`listener.1.defaultcertificate=*`<br>
 `listener.1.host=0.0.0.0`address where to listen at<br>
 `listener.1.port=8080`<br>
 `listener.1.enabled=true|false`<br>
-`listener.1.ocps=true|false`<br>
+`listener.1.ocsp=true|false`<br>
 `listener.1.ssl=true|false`<br>
+`listener.1.sslprotocols=TLSv1,TLSv1.1,TLSv1.2,TLSv1.3`<br>
 `listener.1.defaultcertificate=certificate-1` id of the certificate to use as default whether none certificate has been setup<br>
 
 ## Backends
