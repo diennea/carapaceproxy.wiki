@@ -68,7 +68,7 @@ mvn release:prepare -DautoVersionSubmodules=true  -DreleaseVersion=$RELEASE_VERS
 From now you can expect:
 - in BRANCH_NAME pom.xml version is RELEASE_DEVELOPMENT_VERSION
 - you have a new tag named TAG
-- in TAG version.xml is RELEASE_VERSION
+- in TAG pom.xml version is RELEASE_VERSION
 
 ## Generate the artifacts and create release page on GitHub
 
