@@ -111,3 +111,9 @@ One of the most important properties you may need to set up whether you want to 
 ## Backend health management
 _BackendHealthManager_ takes care of monitoring backend status periodically by fetching a _probe_ from the path specified in each backend with property the `probePath`. By default the value is __0__ and whether you want to change it you need to define it as follow:
 `healthmanager.period=value_in_seconds`
+
+## Cache management
+`cache.maxsize=0` Maximum cache size in bytes (0 for unlimited) 
+<br>
+`cache.maxfile=xx` Maximum file size in bytes that carapace must cache. If not set, files of any size are cached. 
+<br>
