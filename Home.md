@@ -7,5 +7,5 @@
 * [Clustering Carapace](https://github.com/diennea/carapaceproxy/wiki/Clustering-Carapace-Proxy)
 * [Matching Expression Language](https://github.com/diennea/carapaceproxy/wiki/Matching-Expression-Language)
 * [HTTP Headers Management](https://github.com/diennea/carapaceproxy/wiki/HTTP-Headers-Management)
-* [Configurations Handbook](https://github.com/diennea/carapaceproxy/wiki/Practical-Use-Case-Configurations)
+* [Configurations Book](https://github.com/diennea/carapaceproxy/wiki/Configuration-Book)
 * [Release Guide](https://github.com/diennea/carapaceproxy/wiki/Release-guide)
