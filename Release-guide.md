@@ -76,4 +76,4 @@ From now you can expect:
 git checkout $TAG
 mvn clean install -Pproduction -DskipTests 
 ```
-On the Releases page upload carapace-server ZIP to the tag and add news and noteworthy for the release.
+On the [Releases page](https://github.com/diennea/carapaceproxy/releases/new) upload carapace-server ZIP to the tag and add news and noteworthy for the release.
