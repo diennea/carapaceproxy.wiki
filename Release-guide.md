@@ -44,6 +44,7 @@ From now you can expect:
 
 
 ## Prepare release branch (for minor/point releases)
+Be sure that all fixes have been cherry-picked into the release branch.
 
 ```
 BRANCH_NAME=release/1.0
